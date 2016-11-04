@@ -20,4 +20,4 @@ Then to switch from windowed mode to full screen mode, and visa versa either hov
 
 ### Playback Controls
 To show or hide the playback controls in the bottom right hand corner simply click the "toggle controls" on the right hand side of the hidden bar. Furthermore the space bar or the down arrow will trigger the play pause, the left arrow will move to the previous track and the right arrow will skip to the next track.
-![](https://i.imgur.com/LhqB1Fh.jpg)
+![](https://i.imgur.com/62uTwjb.png)
