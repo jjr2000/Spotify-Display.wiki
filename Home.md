@@ -11,8 +11,13 @@ Spotify Display alleviates this problem in one very easy way, it will extract wh
 
 ## Usage
 
+### Full Screen
 Spotify display has been designed to be extremely  easy to use, all you have to do is open it and it'll start working!
 Then to switch from windowed mode to full screen mode, and visa versa either hover near the top and a bar will appear to click on, or just press the escape  key.
 
 ### Hidden Bar
 ![](https://i.imgur.com/kcba28k.png)
+
+### Playback Controls
+To show or hide the playback controls in the bottom right hand corner simply click the "toggle controls" on the right hand side of the hidden bar. Furthermore the space bar or the down arrow will trigger the play pause, the left arrow will move to the previous track and the right arrow will skip to the next track.
+![](https://i.imgur.com/LhqB1Fh.jpg)
