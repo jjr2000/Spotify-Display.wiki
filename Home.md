@@ -15,4 +15,4 @@ Spotify display has been designed to be extremely  easy to use, all you have to 
 Then to switch from windowed mode to full screen mode, and visa versa either hover near the top and a bar will appear to click on, or just press the escape  key.
 
 ### Hidden Bar
-![](https://i.imgur.com/S1r4izA.jpg)
+![](https://i.imgur.com/kcba28k.png)
