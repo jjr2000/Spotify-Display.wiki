@@ -1,4 +1,4 @@
-## Downloads Version 1.0.0.4
+## Download the latest version
 # Installer
 I have created an unsigned installer as the easiest way to get the project up and running.
 The link to the latest version of that is [here.](https://github.com/jjr2000/Spotify-Display/raw/master/Pre-Complied/Spotify%20Display.exe)
